@@ -228,3 +228,13 @@ footer form input, textarea{
     text-align: center;
     margin-left: 30%;
 }
+.made-by{
+  color: white;
+  margin:20px 10px;
+  width: 100%;
+  background: black;
+  color: white;
+  padding: 20px 0;
+
+}
+/* footer css style end */
