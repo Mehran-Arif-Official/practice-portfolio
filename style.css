@@ -149,3 +149,37 @@ ul li a:hover {
 .box-card h3{
     margin-bottom:8%;
 }
+/* My Amazing Works Section Start */
+.amazing-work-parent{
+    text-align: center;
+}
+.portfolio{
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    margin-top: 2%;
+    gap: 3px;
+    grid-auto-rows: 250px;
+}
+.portfolio img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.box-1{
+grid-area: one;
+}
+.box-2{
+    grid-area: two;
+}
+.box-3{
+    grid-area: three;
+}
+.box-4{
+    grid-area: four;
+}
+.box-5{
+    grid-area: five;
+}
+.box-6{
+    grid-area: six;
+}
